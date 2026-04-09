@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.6"/>
+      <stop offset="0.45" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="r" cx="70%" cy="60%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#07040f"/>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <circle cx="860" cy="580" r="340" fill="url(#r)" filter="url(#blur)"/>
+  <circle cx="320" cy="240" r="240" fill="url(#r)" filter="url(#blur)"/>
+  <g fill="#ffffff" fill-opacity="0.92">
+    <text x="60" y="120" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="56" font-weight="700">Memory #4</text>
+    <text x="60" y="175" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" font-size="28" font-weight="500" fill-opacity="0.78">Swap with your own photo.</text>
+  </g>
+</svg>
